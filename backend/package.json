@@ -9,7 +9,7 @@
     "dev": "tsx watch src/server.ts"
   },
   "keywords": [],
-  "author": "",
+  "author": "Noel Regis <noelregis718@gmail.com> (https://github.com/noelregis718)",
   "license": "ISC",
   "dependencies": {
     "cors": "^2.8.6",

@@ -322,11 +322,17 @@ https://github.com/user-attachments/assets/cfe2c816-24d8-4c59-ac8e-bd49fd3ba10b
 
 Covers: adaptive difficulty in action · score & streak updates · leaderboard live refresh · backend walkthrough
 
+## 📞 Contact
+
+- **Author:** Noel Regis
+- **Email:** [noelregis718@gmail.com](mailto:noelregis718@gmail.com)
+- **GitHub:** [@noelregis718](https://github.com/noelregis718)
+
 ---
 
 <div align="center">
 
-Made with ⚡ — BrainBolt Assignment Submission · 2026
+Made with ⚡ by [Noel Regis](https://github.com/noelregis718) · BrainBolt Assignment Submission · 2026
 
 </div>
 
